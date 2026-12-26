@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "persistent-tasks-with-sqlite",
+      "title": "Persistent Tasks with SQLite",
+      "description": "Store FastAPI task data in SQLite for persistent CRUD operations",
+      "path": "assignments/persistent-tasks-with-sqlite",
+      "dueDate": "2027-01-02",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "main.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
